@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Laptops</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TechStore - Catálogo de Laptops</h1>
+        <p>Explorá nuestros modelos disponibles</p>
+    </header>
+
+    <main>
+        <!-- Sección de búsqueda y filtros -->
+        <section class="panel-filtros">
+            <!-- Búsqueda exacta con .find() -->
+            <div class="grupo-filtro">
+                <input type="text" id="buscadorModelo" placeholder="Modelo exacto (ej: XPS 13)">
+                <button onclick="buscarPorModelo()">Buscar modelo</button>
+            </div>
+
+            <!-- Filtros combinados con .filter() -->
+            <div class="grupo-filtro">
+                <select id="filtroMarca">
+                    <option value="">Todas las marcas</option>
+                    <option value="Apple">Apple</option>
+                    <option value="Dell">Dell</option>
+                    <option value="HP">HP</option>
+                    <option value="Lenovo">Lenovo</option>
+                    <option value="ASUS">ASUS</option>
+                    <option value="Acer">Acer</option>
+                    <option value="Microsoft">Microsoft</option>
+                    <option value="Samsung">Samsung</option>
+                    <option value="MSI">MSI</option>
+                    <option value="Razer">Razer</option>
+                </select>
+
+                <select id="filtroAnio">
+                    <option value="">Todos los años</option>
+                    <option value="2020">2020</option>
+                    <option value="2021">2021</option>
+                </select>
+
+                <button onclick="filtrarLaptops()">Filtrar</button>
+                <button class="btn-secundario" onclick="mostrarTodas()">Ver todas</button>
+            </div>
+        </section>
+
+        <!-- Mensaje de estado -->
+        <p id="mensajeEstado" class="estado"></p>
+
+        <!-- Contenedor dinámico de tarjetas -->
+        <section id="contenedorProductos" class="grilla-productos"></section>
+    </main>
+
+    <footer>
+        <p>Proyecto Integrador - Desarrollo Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
